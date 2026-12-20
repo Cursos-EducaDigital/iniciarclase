@@ -10,16 +10,16 @@ const REDIRECT_FILE = "redirect.json";
 
 const DEFAULT_JITSI_URL = "";
 
-/* Comprueba que el destino sea una URL válida de meet.jit.si. */
+/* Comprueba que el destino sea una URL válida. */
 function isValidJitsiUrl(value) {
   try {
     const url = new URL(value);
     return url.protocol === "https:" &&
-      url.hostname === "meet.jit.si" &&
-      url.pathname.length > 1;
+      url.hostname.includes(".");
   } catch {
     return false;
   }
+}
 }
 
 /* Página pública: obtiene el enlace configurado y prepara el botón. */
