@@ -20,7 +20,6 @@ function isValidJitsiUrl(value) {
     return false;
   }
 }
-}
 
 /* Página pública: obtiene el enlace configurado y prepara el botón. */
 async function initializeAccessPage() {
