@@ -3,7 +3,7 @@
    Configura estos dos valores antes de publicar.
 ===================================================== */
 
-const GITHUB_OWNER = "TU_USUARIO_DE_GITHUB";
+const GITHUB_OWNER = "Cursos-EducaDigital";
 const GITHUB_REPO = "iniciarclase";
 const GITHUB_BRANCH = "main";
 const REDIRECT_FILE = "redirect.json";
