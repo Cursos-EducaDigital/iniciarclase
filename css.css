@@ -1,1 +1,269 @@
 
+/* =====================================================
+   EDUCA DIGITAL — INICIAR CLASE
+   Rojo: #e11d48 | Gris azulado: #2e4053
+===================================================== */
+
+:root {
+  --ed-red: #e11d48;
+  --ed-blue: #2e4053;
+  --ed-white: #ffffff;
+  --ed-muted: #d7dee5;
+  --ed-shadow: 0 18px 55px rgba(10, 20, 30, .24);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 28px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ed-blue);
+  color: var(--ed-white);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.access-card,
+.admin-card {
+  width: min(100%, 520px);
+  text-align: center;
+  background: rgba(255, 255, 255, .055);
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 22px;
+  box-shadow: var(--ed-shadow);
+}
+
+.access-card {
+  padding: 48px 30px 34px;
+}
+
+.brand-logo {
+  display: block;
+  width: 148px;
+  height: 148px;
+  max-width: 45vw;
+  max-height: 45vw;
+  object-fit: contain;
+  margin: 0 auto 34px;
+  border-radius: 24px;
+}
+
+.enter-button,
+.admin-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 0 38px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--ed-red);
+  color: var(--ed-white);
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: .7px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform .2s ease, background-color .2s ease, box-shadow .2s ease, opacity .2s ease;
+}
+
+.enter-button {
+  min-width: 220px;
+}
+
+.enter-button:hover,
+.admin-button:hover {
+  background: #c9153d;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(225, 29, 72, .3);
+}
+
+.enter-button:active,
+.admin-button:active {
+  transform: translateY(1px) scale(.98);
+  box-shadow: none;
+}
+
+.enter-button:focus-visible,
+.admin-button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--ed-white);
+  outline-offset: 4px;
+}
+
+.enter-button.is-loading,
+.enter-button.is-disabled {
+  opacity: .65;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.access-message {
+  min-height: 20px;
+  margin: 20px 0 30px;
+  color: var(--ed-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.site-link,
+.back-link {
+  color: var(--ed-white);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-decoration: none;
+  opacity: .8;
+  transition: opacity .2s ease;
+}
+
+.site-link:hover,
+.back-link:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* Panel administrativo */
+.admin-card {
+  padding: 34px;
+  text-align: left;
+}
+
+.admin-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+  color: var(--ed-white);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.admin-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 11px;
+  object-fit: contain;
+}
+
+.admin-card h1 {
+  margin: 0 0 10px;
+  text-align: center;
+  font-size: clamp(23px, 5vw, 29px);
+}
+
+.admin-intro {
+  margin: 0 auto 28px;
+  max-width: 390px;
+  color: var(--ed-muted);
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-form label {
+  margin-top: 9px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.admin-form input {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, .96);
+  color: #202a33;
+  font: inherit;
+  font-size: 14px;
+}
+
+.admin-form input::placeholder {
+  color: #78838d;
+}
+
+.field-help {
+  margin: 0 0 10px;
+  color: var(--ed-muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.admin-button {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.admin-status {
+  min-height: 22px;
+  margin: 18px 0;
+  color: var(--ed-white);
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.admin-status.is-error {
+  color: #ffb4c3;
+}
+
+.admin-status.is-success {
+  color: #b8f3ce;
+}
+
+.back-link {
+  display: block;
+  margin-top: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+@media (max-width: 480px) {
+  .access-card {
+    padding: 38px 20px 28px;
+  }
+
+  .brand-logo {
+    width: 128px;
+    height: 128px;
+  }
+
+  .admin-card {
+    padding: 27px 20px;
+  }
+
+  .enter-button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
