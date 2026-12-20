@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2e4053">
+  <title>Administrar acceso | Educa Digital</title>
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="stylesheet" href="css.css">
+  <script src="js.js" defer></script>
+</head>
+<body class="admin-page">
+  <main class="admin-card">
+    <a class="admin-brand" href="index.html" aria-label="Volver al acceso">
+      <img class="admin-logo" src="logo.png" alt="Educa Digital">
+      <span>EDUCA DIGITAL</span>
+    </a>
+
+    <h1>Administrar acceso</h1>
+    <p class="admin-intro">Actualiza el enlace de la sala para que el botón de ingreso dirija a la clase correcta.</p>
+
+    <form id="adminForm" class="admin-form">
+      <label for="roomUrl">Enlace completo de la sala Jitsi</label>
+      <input
+        id="roomUrl"
+        name="roomUrl"
+        type="url"
+        placeholder="https://meet.jit.si/NOMBRE-DE-SALA"
+        autocomplete="url"
+        required
+      >
+
+      <label for="githubToken">Token de GitHub</label>
+      <input
+        id="githubToken"
+        name="githubToken"
+        type="password"
+        placeholder="Pega aquí tu token de acceso"
+        autocomplete="off"
+        required
+      >
+      <p class="field-help">El token se utiliza solamente en esta pestaña y no se guarda en archivos ni en el navegador.</p>
+
+      <button class="admin-button" id="saveButton" type="submit">GUARDAR CAMBIOS</button>
+    </form>
+
+    <p class="admin-status" id="adminStatus" role="status" aria-live="polite"></p>
+    <a class="back-link" href="index.html">← Volver a la página de ingreso</a>
+  </main>
+</body>
+</html>
